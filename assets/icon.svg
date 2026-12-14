@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Admit One app icon: a Mocha ticket, stage band on top, punched stub on the right -->
+  <defs>
+    <mask id="punch">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <circle cx="700" cy="232" r="58" fill="#000"/>
+      <circle cx="700" cy="792" r="58" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#punch)">
+    <rect x="72" y="232" width="880" height="560" rx="72" fill="#313244"/>
+    <path d="M144 232h556v120H72v-48a72 72 0 0 1 72-72z" fill="#b4befe"/>
+  </g>
+  <path d="M700 300v424" stroke="#1e1e2e" stroke-width="18" stroke-dasharray="34 26" stroke-linecap="round"/>
+  <rect x="152" y="438" width="420" height="66" rx="14" fill="#cdd6f4"/>
+  <rect x="152" y="548" width="290" height="44" rx="12" fill="#7f849c"/>
+  <g fill="#cba6f7"><rect x="770" y="452" width="22" height="200" rx="6"/><rect x="812" y="452" width="40" height="200" rx="6"/><rect x="872" y="452" width="16" height="200" rx="6"/></g>
+</svg>

@@ -1,0 +1,31 @@
+# Builds Admit One from this repository checkout (no download needed).
+# Usage, from the repo root:   cd packaging/arch && makepkg -si
+pkgname=admit-one
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Local-first internship application tracker (Tauri: Rust + TypeScript)"
+arch=('x86_64' 'aarch64')
+url="https://github.com/liamreeves34/admit-one"
+license=('custom')
+depends=('webkit2gtk-4.1' 'gtk3' 'libayatana-appindicator')
+makedepends=('rust' 'cargo' 'nodejs' 'npm')
+options=('!lto' '!debug')
+
+_root="$(realpath "$startdir/../..")"
+
+build() {
+  cd "$_root"
+  npm ci
+  # --no-bundle: just the release binary; the web UI is embedded in it.
+  npx tauri build --no-bundle
+}
+
+package() {
+  cd "$_root"
+  install -Dm755 "src-tauri/target/release/admit-one" "$pkgdir/usr/bin/admit-one"
+  install -Dm644 "packaging/linux/admit-one.desktop" "$pkgdir/usr/share/applications/admit-one.desktop"
+  install -Dm644 "src-tauri/icons/32x32.png" "$pkgdir/usr/share/icons/hicolor/32x32/apps/admit-one.png"
+  install -Dm644 "src-tauri/icons/128x128.png" "$pkgdir/usr/share/icons/hicolor/128x128/apps/admit-one.png"
+  install -Dm644 "src-tauri/icons/128x128@2x.png" "$pkgdir/usr/share/icons/hicolor/256x256/apps/admit-one.png"
+  install -Dm644 "assets/icon.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/admit-one.svg"
+}

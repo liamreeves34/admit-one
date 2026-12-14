@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Admit One
+GenericName=Internship Tracker
+Comment=Track internship applications, deadlines and next steps
+Exec=admit-one
+Icon=admit-one
+Terminal=false
+Categories=Office;ProjectManagement;
+Keywords=internship;applications;tracker;kanban;
+StartupWMClass=admit-one

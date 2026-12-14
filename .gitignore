@@ -1,0 +1,21 @@
+# build output
+node_modules
+dist
+src-tauri/target
+src-tauri/gen/schemas
+
+# Arch package build leftovers
+packaging/arch/src
+packaging/arch/pkg
+packaging/arch/*.pkg.tar.*
+
+# design working files: screenshots and sketches contain personal application data
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/hook.cache.json
+.impeccable/config.local.json
+
+# local AI-assistant tooling (not part of the app)
+.claude/
+.agents/
+.codex/

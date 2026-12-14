@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T20:57:36+00:00",
+  "title": "Design System: Admit One",
+  "extensions": {
+    "colorMeta": {
+      "crust": {
+        "role": "neutral",
+        "displayName": "Crust",
+        "canonical": "#11111b",
+        "tonalRamp": [
+          "#21212b",
+          "#38384d",
+          "#4d4d70",
+          "#616194",
+          "#8383af",
+          "#aaaac5",
+          "#d0d0dd",
+          "#f1f1f4"
+        ]
+      },
+      "mantle": {
+        "role": "neutral",
+        "displayName": "Mantle",
+        "canonical": "#181825",
+        "tonalRamp": [
+          "#22222b",
+          "#39394c",
+          "#4e4e6e",
+          "#626292",
+          "#8484ae",
+          "#ababc4",
+          "#d0d0dc",
+          "#f1f1f4"
+        ]
+      },
+      "base": {
+        "role": "neutral",
+        "displayName": "Base",
+        "canonical": "#1e1e2e",
+        "tonalRamp": [
+          "#22222b",
+          "#39394c",
+          "#4e4e6e",
+          "#636392",
+          "#8585ad",
+          "#ababc4",
+          "#d0d0dc",
+          "#f1f1f4"
+        ]
+      },
+      "surface0": {
+        "role": "neutral",
+        "displayName": "Surface0",
+        "canonical": "#313244",
+        "tonalRamp": [
+          "#23232a",
+          "#3b3c4a",
+          "#52536b",
+          "#686a8d",
+          "#898ba9",
+          "#aeafc1",
+          "#d2d2db",
+          "#f1f1f3"
+        ]
+      },
+      "surface1": {
+        "role": "neutral",
+        "displayName": "Surface1",
+        "canonical": "#45475a",
+        "tonalRamp": [
+          "#232429",
+          "#3c3d48",
+          "#545668",
+          "#6b6e89",
+          "#8c8fa6",
+          "#b0b1bf",
+          "#d3d3da",
+          "#f1f1f3"
+        ]
+      },
+      "surface2": {
+        "role": "neutral",
+        "displayName": "Surface2",
+        "canonical": "#585b70",
+        "tonalRamp": [
+          "#242429",
+          "#3d3e48",
+          "#555867",
+          "#6d7088",
+          "#8d90a5",
+          "#b1b2bf",
+          "#d3d4da",
+          "#f1f2f3"
+        ]
+      },
+      "overlay1": {
+        "role": "neutral",
+        "displayName": "Overlay1",
+        "canonical": "#7f849c",
+        "tonalRamp": [
+          "#242429",
+          "#3d3f48",
+          "#555868",
+          "#6c7189",
+          "#8d91a5",
+          "#b0b3bf",
+          "#d3d4da",
+          "#f1f2f3"
+        ]
+      },
+      "subtext0": {
+        "role": "neutral",
+        "displayName": "Subtext0",
+        "canonical": "#a6adc8",
+        "tonalRamp": [
+          "#21232b",
+          "#383c4d",
+          "#4c5470",
+          "#606b95",
+          "#828cb0",
+          "#aab0c5",
+          "#d0d2dd",
+          "#f1f1f4"
+        ]
+      },
+      "subtext1": {
+        "role": "neutral",
+        "displayName": "Subtext1",
+        "canonical": "#bac2de",
+        "tonalRamp": [
+          "#1f222e",
+          "#323952",
+          "#445079",
+          "#5364a2",
+          "#7786bb",
+          "#a3accc",
+          "#ccd1e0",
+          "#f0f1f5"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "canonical": "#cdd6f4",
+        "tonalRamp": [
+          "#191f34",
+          "#25335f",
+          "#2e448f",
+          "#3254c3",
+          "#5b78d7",
+          "#92a4dd",
+          "#c4cde8",
+          "#eef0f7"
+        ]
+      },
+      "lavender": {
+        "role": "stage",
+        "displayName": "Lavender (Saved)",
+        "canonical": "#b4befe",
+        "tonalRamp": [
+          "#11173b",
+          "#16226e",
+          "#1529a8",
+          "#0c2ae8",
+          "#3b55f7",
+          "#7f8ef0",
+          "#bbc2f1",
+          "#ebedf9"
+        ]
+      },
+      "blue": {
+        "role": "stage",
+        "displayName": "Blue (Applied)",
+        "canonical": "#89b4fa",
+        "tonalRamp": [
+          "#13223a",
+          "#19386c",
+          "#194ea4",
+          "#1362e2",
+          "#4084f2",
+          "#82abed",
+          "#bdd0f0",
+          "#ecf1f9"
+        ]
+      },
+      "teal": {
+        "role": "stage",
+        "displayName": "Teal (Assessment)",
+        "canonical": "#94e2d5",
+        "tonalRamp": [
+          "#1a332e",
+          "#285c54",
+          "#338a7b",
+          "#3abba6",
+          "#62d0be",
+          "#96d9ce",
+          "#c6e6e1",
+          "#eef6f5"
+        ]
+      },
+      "mauve": {
+        "role": "primary",
+        "displayName": "Mauve (interactive, Interview)",
+        "canonical": "#cba6f7",
+        "tonalRamp": [
+          "#251438",
+          "#3f1d68",
+          "#591f9e",
+          "#721cd9",
+          "#9249e9",
+          "#b387e8",
+          "#d4bfed",
+          "#f2ecf8"
+        ]
+      },
+      "green": {
+        "role": "stage",
+        "displayName": "Green (Offer)",
+        "canonical": "#a6e3a1",
+        "tonalRamp": [
+          "#1c321b",
+          "#2e5b2a",
+          "#3c8735",
+          "#47b83d",
+          "#6dcd65",
+          "#9dd798",
+          "#c9e5c7",
+          "#eff6ee"
+        ]
+      },
+      "maroon": {
+        "role": "stage",
+        "displayName": "Maroon (Rejected)",
+        "canonical": "#eba0ac",
+        "tonalRamp": [
+          "#34181d",
+          "#60252e",
+          "#902d3d",
+          "#c43148",
+          "#d85a6e",
+          "#dd929e",
+          "#e8c4ca",
+          "#f7eeef"
+        ]
+      },
+      "peach": {
+        "role": "urgency",
+        "displayName": "Peach (due within 7 days)",
+        "canonical": "#fab387",
+        "tonalRamp": [
+          "#3a2213",
+          "#6c3919",
+          "#a44e19",
+          "#e26212",
+          "#f28440",
+          "#edab82",
+          "#f0d0bd",
+          "#f9f1ec"
+        ]
+      },
+      "red": {
+        "role": "urgency",
+        "displayName": "Red (overdue, danger)",
+        "canonical": "#f38ba8",
+        "tonalRamp": [
+          "#38151f",
+          "#671e32",
+          "#9c2143",
+          "#d61f52",
+          "#e74b76",
+          "#e788a3",
+          "#edc0cc",
+          "#f8ecf0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Stub date and strip count; mono tabular, scales with the stub."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Welcome ticket title only."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Organization name, uppercase, clamped."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base UI text, role line, inputs."
+      },
+      "body-sm": {
+        "displayName": "Body Sm",
+        "purpose": "Ticket field values and save state."
+      },
+      "band": {
+        "displayName": "Band",
+        "purpose": "Ticket band: type and #number."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Mono uppercase field labels, stub month, counts."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "ADMIT/ONE in the title bar."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-cast",
+        "value": "-12px 0 32px rgb(0 0 0 / .35)",
+        "purpose": "Editor panel over the board."
+      },
+      {
+        "name": "toast-lift",
+        "value": "0 8px 24px rgb(0 0 0 / .4)",
+        "purpose": "Floating status/undo toast."
+      },
+      {
+        "name": "selection-ring",
+        "value": "0 0 0 2px #cba6f7",
+        "purpose": "Selected or focused ticket."
+      },
+      {
+        "name": "drop-line",
+        "value": "0 -6px 0 -4px #cba6f7",
+        "purpose": "Drag insertion point above a ticket."
+      }
+    ],
+    "motion": [
+      {
+        "name": "none",
+        "value": "none",
+        "purpose": "No transitions or easing; moves and edits snap into place."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1300px"
+      },
+      {
+        "name": "ticket-narrow (container)",
+        "value": "170px"
+      },
+      {
+        "name": "min-window",
+        "value": "1100x640"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ticket",
+      "kind": "card",
+      "refersTo": "ticket",
+      "description": "Signature component: stage band with type and #number, uppercase organization, Letters/Next fields, perforated barcoded deadline stub (shown in the due-soon peach state).",
+      "html": "<div class=\"ds-tk ds-soon\" tabindex=\"0\"><div class=\"ds-tk-main\"><div class=\"ds-tk-band\"><span>REU</span><span>#003</span></div><div class=\"ds-tk-co\">Example Institute</div><div class=\"ds-tk-role\">Summer research program</div><dl class=\"ds-tk-f\"><dt>Letters</dt><dd>Two requested</dd><dt>Next</dt><dd>Submit statement</dd></dl></div><div class=\"ds-tk-stub\"><small>Jan</small><b>27</b><svg class=\"ds-tk-bc\" viewBox=\"0 0 41 14\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><rect x=\"0\" y=\"0\" width=\"2\" height=\"14\"/><rect x=\"3\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"6\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"9\" y=\"0\" width=\"2\" height=\"14\"/><rect x=\"12\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"15\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"18\" y=\"0\" width=\"2\" height=\"14\"/><rect x=\"21\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"24\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"27\" y=\"0\" width=\"2\" height=\"14\"/><rect x=\"30\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"33\" y=\"0\" width=\"1\" height=\"14\"/><rect x=\"36\" y=\"0\" width=\"2\" height=\"14\"/><rect x=\"39\" y=\"0\" width=\"1\" height=\"14\"/></svg></div></div>",
+      "css": ".ds-tk { --hole: var(--base, #1e1e2e); --c: var(--lavender, #b4befe); position: relative; display: flex; width: 220px; background: var(--s0, #313244); border-radius: 6px; color: var(--text, #cdd6f4); font: 13px/1.35 \"Geist\", system-ui, sans-serif; } .ds-tk:hover { background: #3a3c52; } .ds-tk:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--mauve, #cba6f7); } .ds-tk::before, .ds-tk::after { content: ''; position: absolute; right: 49px; width: 14px; height: 14px; border-radius: 50%; background: var(--hole); } .ds-tk::before { top: -7px; } .ds-tk::after { bottom: -7px; } .ds-tk-main { flex: 1; min-width: 0; display: flex; flex-direction: column; } .ds-tk-band { display: flex; justify-content: space-between; padding: 3px 9px; background: var(--c); color: var(--crust, #11111b); font: 700 11px/1.45 \"Geist Mono\", ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; border-radius: 6px 0 0 0; } .ds-tk-co { padding: 7px 9px 0; font-weight: 700; font-size: 13.5px; line-height: 1.15; letter-spacing: .02em; text-transform: uppercase; } .ds-tk-role { padding: 2px 9px 0; color: var(--sub1, #bac2de); } .ds-tk-f { display: grid; grid-template-columns: auto 1fr; gap: 3px 8px; padding: 7px 9px 9px; margin: 0; } .ds-tk-f dt { font: 500 11px/16px \"Geist Mono\", ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--sub0, #a6adc8); } .ds-tk-f dd { margin: 0; font-size: 12px; line-height: 16px; } .ds-tk-stub { width: 56px; flex: none; border-left: 2px dashed var(--hole); display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 0; } .ds-tk-stub small { font: 500 11px \"Geist Mono\", ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--sub0, #a6adc8); } .ds-tk-stub b { font: 700 19px/1 \"Geist Mono\", ui-monospace, monospace; font-variant-numeric: tabular-nums; } .ds-tk-bc { margin-top: auto; width: 70%; height: 14px; fill: var(--sub0, #a6adc8); opacity: .6; } .ds-tk.ds-soon .ds-tk-stub, .ds-tk.ds-soon .ds-tk-stub small { color: var(--peach, #fab387); }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one mauve action per view: Issue ticket.",
+      "html": "<button class=\"ds-btn ds-btn-primary\" type=\"button\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 3v10M3 8h10\"/></svg>Issue ticket <kbd class=\"ds-kbd\">N</kbd></button>",
+      "css": ".ds-btn { height: 32px; padding: 0 12px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; font: 600 13px \"Geist\", system-ui, sans-serif; cursor: pointer; border: 0; background: none; } .ds-btn:focus-visible { outline: 2px solid var(--mauve, #cba6f7); outline-offset: 2px; } .ds-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; } .ds-kbd { font: 500 11px/1 \"Geist Mono\", ui-monospace, monospace; border: 1px solid currentColor; border-radius: 3px; padding: 2px 4px; opacity: .8; } .ds-btn-primary { background: var(--mauve, #cba6f7); color: var(--crust, #11111b); } .ds-btn-primary:hover { background: #d7baf9; } .ds-btn-primary:active { background: var(--mauve, #cba6f7); }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary actions: Import CSV, Open, Undo.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\" type=\"button\">Import CSV</button>",
+      "css": ".ds-btn { height: 32px; padding: 0 12px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; font: 600 13px \"Geist\", system-ui, sans-serif; cursor: pointer; border: 0; background: none; } .ds-btn:focus-visible { outline: 2px solid var(--mauve, #cba6f7); outline-offset: 2px; } .ds-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; } .ds-kbd { font: 500 11px/1 \"Geist Mono\", ui-monospace, monospace; border: 1px solid currentColor; border-radius: 3px; padding: 2px 4px; opacity: .8; } .ds-btn-quiet { border: 1px solid var(--s1, #45475a); color: var(--sub1, #bac2de); font-weight: 500; } .ds-btn-quiet:hover, .ds-btn-quiet:active { border-color: var(--mauve, #cba6f7); color: var(--text, #cdd6f4); }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Destructive action in the editor footer.",
+      "html": "<button class=\"ds-btn ds-btn-danger\" type=\"button\">Delete ticket</button>",
+      "css": ".ds-btn { height: 32px; padding: 0 12px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; font: 600 13px \"Geist\", system-ui, sans-serif; cursor: pointer; border: 0; background: none; } .ds-btn:focus-visible { outline: 2px solid var(--mauve, #cba6f7); outline-offset: 2px; } .ds-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; } .ds-kbd { font: 500 11px/1 \"Geist Mono\", ui-monospace, monospace; border: 1px solid currentColor; border-radius: 3px; padding: 2px 4px; opacity: .8; } .ds-btn-danger { border: 1px solid var(--s1, #45475a); color: var(--red, #f38ba8); font-weight: 500; } .ds-btn-danger:hover, .ds-btn-danger:active { border-color: var(--red, #f38ba8); }"
+    },
+    {
+      "name": "Type Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Type filter pill with mono count; pressed state is the active filter.",
+      "html": "<button class=\"ds-chip\" type=\"button\" aria-pressed=\"true\">All<span>12</span></button> <button class=\"ds-chip\" type=\"button\" aria-pressed=\"false\">REU<span>9</span></button>",
+      "css": ".ds-chip { height: 28px; padding: 0 11px; border-radius: 14px; border: 1px solid var(--s1, #45475a); background: none; color: var(--sub1, #bac2de); font: 13px \"Geist\", system-ui, sans-serif; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; } .ds-chip span { font: 500 11px \"Geist Mono\", ui-monospace, monospace; color: var(--sub0, #a6adc8); } .ds-chip:hover { border-color: var(--s2, #585b70); color: var(--text, #cdd6f4); } .ds-chip:focus-visible { outline: 2px solid var(--mauve, #cba6f7); outline-offset: 2px; } .ds-chip:active, .ds-chip[aria-pressed='true'] { background: var(--s0, #313244); border-color: var(--mauve, #cba6f7); color: var(--text, #cdd6f4); }"
+    },
+    {
+      "name": "Search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Title-bar search; #number jumps to a ticket.",
+      "html": "<label class=\"ds-search\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"7\" r=\"4.5\"/><path d=\"M10.5 10.5 14 14\"/></svg><input type=\"search\" placeholder=\"Search or jump to #007\" aria-label=\"Search tickets\"><kbd>/</kbd></label>",
+      "css": ".ds-search { display: flex; align-items: center; gap: 8px; width: 320px; height: 32px; padding: 0 8px 0 10px; border: 1px solid var(--s0, #313244); border-radius: 6px; background: var(--base, #1e1e2e); color: var(--sub0, #a6adc8); } .ds-search:hover { border-color: var(--s1, #45475a); } .ds-search:focus-within { border-color: var(--mauve, #cba6f7); } .ds-search svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; } .ds-search input { flex: 1; min-width: 0; height: 100%; background: none; border: 0; outline: 0; color: var(--text, #cdd6f4); font: 13px \"Geist\", system-ui, sans-serif; } .ds-search input::placeholder { color: var(--sub0, #a6adc8); } .ds-search kbd { font: 500 11px/1 \"Geist Mono\", ui-monospace, monospace; border: 1px solid currentColor; border-radius: 3px; padding: 2px 4px; opacity: .8; }"
+    },
+    {
+      "name": "Form Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Editor field: mono uppercase label above a base-filled input.",
+      "html": "<label class=\"ds-field\">Organization<input value=\"Example Institute\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; width: 260px; font: 500 11px \"Geist Mono\", ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--sub0, #a6adc8); } .ds-field input { font: 700 13px/1.4 \"Geist\", system-ui, sans-serif; letter-spacing: .02em; text-transform: uppercase; color: var(--text, #cdd6f4); background: var(--base, #1e1e2e); border: 1px solid var(--s1, #45475a); border-radius: 5px; padding: 7px 9px; } .ds-field input:hover { border-color: var(--s2, #585b70); } .ds-field input:focus, .ds-field input:focus-visible { outline: none; border-color: var(--mauve, #cba6f7); }"
+    },
+    {
+      "name": "Column Head and Drop Slot",
+      "kind": "custom",
+      "refersTo": "drop-slot",
+      "description": "Stage column head with 2px stage-hue rule, and the dashed empty-stage slot.",
+      "html": "<section class=\"ds-col\"><header class=\"ds-col-head\"><h2>Applied</h2><span>0</span></header><div class=\"ds-slot\" tabindex=\"0\">Drop a ticket here</div></section>",
+      "css": ".ds-col { --c: var(--blue, #89b4fa); width: 220px; color: var(--text, #cdd6f4); } .ds-col-head { display: flex; align-items: baseline; gap: 8px; padding: 0 2px 8px; margin-bottom: 10px; border-bottom: 2px solid var(--c); } .ds-col-head h2 { margin: 0; font: 700 11px \"Geist Mono\", ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; } .ds-col-head span { margin-left: auto; font: 500 12px \"Geist Mono\", ui-monospace, monospace; color: var(--sub0, #a6adc8); font-variant-numeric: tabular-nums; } .ds-slot { border: 2px dashed var(--s0, #313244); border-radius: 6px; height: 96px; display: flex; align-items: center; justify-content: center; color: var(--sub0, #a6adc8); font: 500 11px/1.5 \"Geist Mono\", ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; } .ds-slot:hover, .ds-slot:active { border-color: var(--mauve, #cba6f7); color: var(--text, #cdd6f4); } .ds-slot:focus-visible { outline: 2px solid var(--mauve, #cba6f7); outline-offset: 2px; }"
+    },
+    {
+      "name": "Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Status or undo toast floating above the footer.",
+      "html": "<div class=\"ds-toast\" role=\"status\"><span>Deleted <b>#004</b></span><button class=\"ds-toast-btn\" type=\"button\">Undo</button></div>",
+      "css": ".ds-toast { display: inline-flex; align-items: center; gap: 14px; padding: 10px 10px 10px 16px; background: var(--s0, #313244); border: 1px solid var(--s1, #45475a); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .4); color: var(--text, #cdd6f4); font: 13px/1.35 \"Geist\", system-ui, sans-serif; } .ds-toast-btn { height: 28px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--s1, #45475a); background: none; color: var(--sub1, #bac2de); font: 500 13px \"Geist\", system-ui, sans-serif; cursor: pointer; } .ds-toast-btn:hover, .ds-toast-btn:active { border-color: var(--mauve, #cba6f7); color: var(--text, #cdd6f4); } .ds-toast-btn:focus-visible { outline: 2px solid var(--mauve, #cba6f7); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Stack of Admissions",
+    "overview": "Every application is a ticket you hold: a stage-coloured band carrying its type and #number, an uppercase organization name, and a perforated stub on the right with the deadline set large in mono and a barcode drawn from the ticket number. The board reads as a stack of real admissions in Catppuccin Mocha's dark, low-glare palette, which suits an app that stays open all day.\n\nThe ticket is data, not costume. Every part of it carries something: the band's hue is the stage, the stub is the deadline, and its colour turns peach or red when the deadline is close or past. The system rejects the category default of grey rounded kanban cards with one blue accent, and rejects ornament or airline jargon with no data behind it.\n\nMoves and edits snap into place: no transitions, no easing.",
+    "keyCharacteristics": [
+      "Catppuccin Mocha, tonal layers from crust (chrome) to surface0 (tickets).",
+      "One fixed hue per stage, everywhere: band, column rule, editor band.",
+      "Geist for the interface; Geist Mono with tabular figures for every date, count and #number.",
+      "The ticket: 6px radius, two punched notches over a dashed perforation, barcoded stub.",
+      "Instant state changes, no motion."
+    ],
+    "rules": [
+      {
+        "name": "The Mauve Means Click Rule",
+        "body": "Mauve marks only things you can act on: buttons, focus, selection, drop targets. The one exception is the Interview stage hue, which the user pinned.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Stage Rule",
+        "body": "A stage's hue never changes and never appears for anything else: Saved is lavender, Applied blue, Assessment teal, Interview mauve, Offer green, Rejected maroon. It shows on the ticket band, the 2px column rule and the editor band.",
+        "section": "colors"
+      },
+      {
+        "name": "The Urgency Rule",
+        "body": "Peach means due within 7 days, and red means overdue. These two colours are the only way urgency is shown. A deadline that hasn't been posted shows a TBA stub in subtext0 at 15px, so no deadline is ever missing from a ticket.",
+        "section": "colors"
+      },
+      {
+        "name": "The Printed Numbers Rule",
+        "body": "Every date, count and ticket number is set in Geist Mono with tabular figures. Ticket numbers are zero-padded to three digits (#007).",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Ticket Rule",
+        "body": "Tickets never cast a shadow. They sit on the board as printed stock. Hover only lightens the body, and dragging fades it to 35% opacity.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give every stage exactly its fixed hue on its band, column rule and editor band.",
+      "**Do** set every date, count and #number in Geist Mono with tabular figures. Zero-pad ticket numbers to three digits.",
+      "**Do** show every deadline on the stub: a date, or TBA in subtext0.",
+      "**Do** use peach only for deadlines within 7 days and red only for overdue (and destructive) states.",
+      "**Do** cut each ticket's notches in its own surface's colour (`--hole`): base on the board, mantle in the strip.",
+      "**Do** change state instantly, with no transitions or easing."
+    ],
+    "donts": [
+      "**Don't** use mauve for anything you can't click, apart from the Interview stage it already owns.",
+      "**Don't** add shadows to tickets. Depth is tonal.",
+      "**Don't** add ticket costume: no airline jargon, seat or gate fields, or decorative barcodes. Every stub element must carry data.",
+      "**Don't** fall back to grey kanban cards with one blue accent.",
+      "**Don't** introduce colours outside Catppuccin Mocha."
+    ]
+  }
+}

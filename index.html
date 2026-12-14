@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Admit One</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="brand" aria-label="Admit One">ADMIT<span aria-hidden="true">/</span>ONE</div>
+      <label class="search">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5 14 14" /></svg>
+        <input id="q" type="search" placeholder="Search or jump to #007" autocomplete="off" spellcheck="false" aria-label="Search tickets, or type a ticket number to jump to it" />
+        <kbd>/</kbd>
+      </label>
+      <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
+      <div class="actions">
+        <button class="btn quiet" id="import" type="button">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13h10" /></svg>
+          Import CSV
+        </button>
+        <button class="btn primary" id="new" type="button">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" /></svg>
+          Issue ticket <kbd>N</kbd>
+        </button>
+      </div>
+      <input type="file" id="file" accept=".csv,text/csv" hidden />
+    </header>
+
+    <section class="strip" id="strip" aria-label="Due this week"></section>
+    <main class="board" id="board"></main>
+
+    <aside class="panel" id="panel" aria-label="Edit ticket" hidden>
+      <div class="panel-band" id="panel-band">
+        <span id="panel-kind"></span>
+        <span id="panel-no"></span>
+        <button class="icon" id="panel-close" type="button" aria-label="Close editor">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" /></svg>
+        </button>
+      </div>
+      <form class="form" id="form" autocomplete="off">
+        <label class="wide">Organization<input name="org" required /></label>
+        <label class="wide">Role or program<input name="role" /></label>
+        <label>Type<input name="kind" list="kinds" placeholder="REU, Industry…" /></label>
+        <label>Stage<select name="stage" id="stage-select"></select></label>
+        <label>Deadline<input name="deadline" type="date" /><small>Leave empty if not posted</small></label>
+        <label>Date applied<input name="applied_on" type="date" /></label>
+        <label class="wide">Letters<input name="letters" placeholder="Who is writing them" /></label>
+        <label class="wide">Next step<input name="next_step" /></label>
+        <label class="wide">Link
+          <span class="link-row"><input name="link" type="url" placeholder="https://" /><button class="btn quiet" id="open-link" type="button">Open</button></span>
+        </label>
+        <label class="wide grow">Notes<textarea name="notes" rows="6"></textarea></label>
+        <datalist id="kinds"></datalist>
+      </form>
+      <div class="panel-foot">
+        <span class="save-state" id="saved-state" aria-live="polite"></span>
+        <button class="btn danger" id="delete" type="button">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4.5h10M6.5 4.5V3h3v1.5M4.5 4.5l.6 8.5h5.8l.6-8.5" /></svg>
+          Delete ticket
+        </button>
+      </div>
+    </aside>
+
+    <footer class="keys" aria-label="Keyboard shortcuts">
+      <span><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> select</span>
+      <span><kbd>Shift</kbd>+<kbd>←</kbd><kbd>→</kbd> move stage</span>
+      <span><kbd>1</kbd>–<kbd>6</kbd> send to stage</span>
+      <span><kbd>Enter</kbd> edit</span>
+      <span><kbd>Del</kbd> delete</span>
+      <span><kbd>Ctrl</kbd>+<kbd>Z</kbd> undo</span>
+      <span><kbd>N</kbd> new</span>
+      <span><kbd>/</kbd> search</span>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
