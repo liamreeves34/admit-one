@@ -37,7 +37,7 @@ Installers are on the [**Releases**](../../releases) page. Pick the file for you
 
 To uninstall, go to **Settings → Apps → Installed apps → Admit One → Uninstall**. Your data file is kept unless you tick **Delete the application data** in the uninstaller; see [where your data lives](#where-your-data-lives).
 
-### Arch Linux and Omarchy (recommended: build the package)
+### Arch Linux (recommended: build the package)
 
 This builds a normal pacman package from the source code, so pacman can update and remove it like any other package.
 
@@ -68,7 +68,7 @@ To uninstall:
 sudo pacman -R admit-one
 ```
 
-### Arch Linux and Omarchy (alternative: AppImage)
+### Arch Linux (alternative: AppImage)
 
 ```bash
 sudo pacman -S --needed fuse2            # AppImages need FUSE 2
